@@ -1,6 +1,6 @@
 # YuHeng: Benchmarking Implicit Multimodal Safety in Chinese High-Context Communication
 
-[![ACM Multimedia Asia 2026](https://img.shields.io/badge/MMAsia%202026-Regular%20Paper-blue)](#paper)
+[![ACM Multimedia Asia 2026 Best Student Paper Award](https://img.shields.io/badge/MMAsia%202026-Best%20Student%20Paper%20Award-gold)](#paper)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-yellow)](evaluation/pyproject.toml)
 
 [Paper DOI](https://doi.org/10.1145/3862739.3863206) · [Supplement](supplement.pdf) · [Public subset](public_subset/README.md) · [Reference evaluator](evaluation/README.md) · [Citation](#citation)
@@ -15,7 +15,7 @@
 
 Beijing University of Posts and Telecommunications
 
-ACM Multimedia Asia (MMAsia ’26), December 15–18, 2026, Hanoi, Vietnam
+🏆 **Best Student Paper Award** · [ACM Multimedia Asia (MMAsia ’26)](https://mmasia2026.org/), December 15–18, 2026, Hanoi, Vietnam
 
 ## Overview
 
